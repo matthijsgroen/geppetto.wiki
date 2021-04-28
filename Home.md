@@ -12,3 +12,6 @@ of creating an animation has the following steps:
 4. Add mutations to the layers
 5. Create controls on the mutations
 6. Create animation tracks from the controls
+
+The contents of step 1 is your texture (most of the time: a `.png` file) The
+contents of the other steps will be stored in a `.json` file.
