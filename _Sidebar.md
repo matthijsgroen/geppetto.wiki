@@ -1,6 +1,6 @@
-- [Home](./Home.md)
-- [Installation](./Installation.md)
+- [Home](./Home)
+- [Installation](./Installation)
 
 ## Screens
 
-- [Layers](./Layers.md)
+- [Layers](./Layers)
