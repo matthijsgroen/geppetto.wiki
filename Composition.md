@@ -27,3 +27,29 @@ folders and add mutations:
   layers from the Layers screen (on purpose).
 - `⬆` Move layer/folder up
 - `⬇` Move layer/folder down
+
+Each mutation type has a different effect on the surface(s) they are applied to.
+When you add a mutation you will see a colored dot added to the center of an
+image. This dot is the 'origin' of the effect. (For instance the point of
+rotation). You can move the origin by using Shift while dragging with the
+mutation selected, or by adjusting the origin manually in the bottom left panel.
+
+### 🟢 Translation mutation
+
+The green circle means translation.
+
+### 🔴 Rotation mutation
+
+The red circle means rotation.
+
+### 🟣 Stretch mutation
+
+The purple circle means stretch.
+
+### ⚪️ Opacity mutation
+
+The white circle means opacity.
+
+### 🟠 Deformation mutation
+
+The orange circle means deformation.
