@@ -10,7 +10,7 @@ left, you can manage the layers:
 - `📄 +` Add Layer
 - `📁 +` Add folder
 - `📑` Clone current selected layer
-- `🗑` Remove the current selected layer
+- `🗑` Remove the current selected layer, or an _empty_ folder
 - `⬆` Move layer/folder up
 - `⬇` Move layer/folder down
 
