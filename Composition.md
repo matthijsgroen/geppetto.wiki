@@ -61,3 +61,51 @@ folder. The origin is changeable, but it will not affect the result.
 
 The orange circle means deformation. It is like translation with radius, only
 its effect will linear decline from the origin towards the radius.
+
+## Adding Controls
+
+Controls allow your image to be controlled from the outside, or by an animation.
+A control has 'steps', each step is a set of values for mutations. By using
+controls, Geppetto will transition these mutations when the controls are
+changed.
+
+You can add a control in the panel called "Controls".
+
+- `⚙️` +` Adds a new control
+- `🗑` Removes selected control
+- `⬆` Moves control up in the list (has no functional effect
+- `⬇` Moves control down in the list (has no functional effect
+
+A Control has a set of steps you can see them as frames where interpolation
+happens between them. The minimal amount is two. To set values for a control,
+select a control, then select the step you want to update using the numbers in
+the bottom of the screen, under the image. Next you select the mutation you want
+to add or update, and select 'Add mutation to control' from the bottom panel.
+You can also set a value there.
+
+Multiple controls can make adjustments to the same mutation.
+
+In case of 'Translation', 'Rotation' and 'Deformation', the different mutations
+are added to eachother. For 'Opacity' and 'Stretch' the mutations are multiplied
+with eachother.
+
+To stop with the 'step adjustment' mode, just click the currently selected step
+again.
+
+## Resources
+
+Mutations and Control use WebGL Resources. Specifically 'Vertex Uniforms'. This
+way the whole mutation process can happen on the GPU, making sure the animation
+is fluent, and freeing up the CPU for JS execution. Animations are done on the
+CPU and do not affect this resource usage. At the bottom right of the screen,
+there is an indicator how many of these 'Vertex Uniforms' are used. There is an
+upper limit of 512 in there. This is the limit of an iPhone. Android devices,
+Chromebooks and Desktop PC's, typically have a limit of 1024 or higher.
+
+If you are playing multiple files at the same time, take into account to stack
+the resource usage. Always make sure to test the animations on the devices you
+want to support.
+
+With mutations and controls added to your image, you are ready for animation!
+This can be done in realtime using the Geppetto player that adjust the controls,
+or by building animation timelines.

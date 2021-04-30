@@ -5,3 +5,4 @@
 
 - [Layers](./Layers)
 - [Composition](./Composition)
+- [Animation](./Animation)
