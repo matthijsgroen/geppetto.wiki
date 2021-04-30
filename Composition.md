@@ -36,20 +36,28 @@ mutation selected, or by adjusting the origin manually in the bottom left panel.
 
 ### 🟢 Translation mutation
 
-The green circle means translation.
+The green circle means translation. With the translation mutator, you can move
+the layer or folder. If you enable the radius option, only the points within the
+radius around the origin are moved.
 
 ### 🔴 Rotation mutation
 
-The red circle means rotation.
+The red circle means rotation. You can use this to rotate a layer or folder
+around its origin (The red dot).
 
 ### 🟣 Stretch mutation
 
-The purple circle means stretch.
+The purple circle means stretch. You can stretch all points of a layer or folder
+using the origin as center of the stretch. 1 is the default size, 0.5 is half
+(scale down) 2 is double the size (scale up). You can use negative values to
+mirror surfaces.
 
 ### ⚪️ Opacity mutation
 
-The white circle means opacity.
+The white circle means opacity. You can change the opacity of an entire layer or
+folder. The origin is changeable, but it will not affect the result.
 
 ### 🟠 Deformation mutation
 
-The orange circle means deformation.
+The orange circle means deformation. It is like translation with radius, only
+its effect will linear decline from the origin towards the radius.
